@@ -1,0 +1,9 @@
+{
+  "name": "apksahl-omr",
+  "applicationId": "com.apksahl.omr",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apksahl"
+}
